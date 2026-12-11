@@ -126,7 +126,7 @@ namespace konyvekasztalk
         }
         private void kivalasztas(object sender, SelectionChangedEventArgs e)
         {
-            if (KonyvDataGrid.SelectedItem is Konyv selectedKonyv)
+            if (KonyvDataGrid.SelectedItem is Konyv )
             {
                 var k = KonyvDataGrid.SelectedItem as Konyv;
 
