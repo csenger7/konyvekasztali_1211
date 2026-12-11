@@ -92,7 +92,38 @@ namespace konyvekasztalk
                 MessageBox.Show("Kérlek, válassz ki egy könyvet a törléshez!");
             }
         }
+        private void modositButton_Click(object sender, RoutedEventArgs e)
+        {
+            if (KonyvDataGrid.SelectedItem is Konyv selectedKonyv)
+            {
+                Kiado kiado = new Kiado(
+                kiadoTextBox.Text,
+                int.Parse(kiadasEvTextBox.Text),
+                orszagTextBox.Text
+                );
 
+                selectedKonyv.cim = cimTextBox.Text;
+
+                selectedKonyv.szerzok = szerzokTextBox.Text.Split(',').ToList();
+
+                selectedKonyv.kiado = kiado;
+
+                selectedKonyv.oldalszam = int.Parse(oldalszamTextBox.Text);
+
+                selectedKonyv.kategoriak = kategoriakTextBox.Text.Split(',').ToList();
+
+                selectedKonyv.ar = int.Parse(arTextBox.Text);
+
+                selectedKonyv.elkeszult = elkeszultCheckBox.IsChecked == true;
+
+                KonyvDataGrid.Items.Refresh();
+                Kiir();
+            }
+            else
+            {
+                MessageBox.Show("Kérlek, válassz ki egy könyvet a módosításhoz!");
+            }
+        }
 
 
 
