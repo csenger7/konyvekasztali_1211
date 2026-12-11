@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("konyvekasztalk")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ab88301dee525d3697c23f1a1633f7e4462b496e")]
 [assembly: System.Reflection.AssemblyProductAttribute("konyvekasztalk")]
 [assembly: System.Reflection.AssemblyTitleAttribute("konyvekasztalk")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

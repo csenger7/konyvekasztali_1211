@@ -124,6 +124,23 @@ namespace konyvekasztalk
                 MessageBox.Show("Kérlek, válassz ki egy könyvet a módosításhoz!");
             }
         }
+        private void kivalasztas(object sender, SelectionChangedEventArgs e)
+        {
+            if (KonyvDataGrid.SelectedItem is Konyv selectedKonyv)
+            {
+                var k = KonyvDataGrid.SelectedItem as Konyv;
+
+                cimTextBox.Text = k.cim;
+                szerzokTextBox.Text = string.Join(", ", k.szerzok);
+                kiadoTextBox.Text = k.kiado.nev;
+                kiadasEvTextBox.Text = k.kiado.kiadas_ev.ToString();
+                orszagTextBox.Text = k.kiado.orszag;
+                oldalszamTextBox.Text = k.oldalszam.ToString();
+                kategoriakTextBox.Text = string.Join(", ", k.kategoriak);
+                arTextBox.Text = k.ar.ToString();
+                elkeszultCheckBox.IsChecked = k.elkeszult;
+            }
+        }
 
 
 

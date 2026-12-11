@@ -12,14 +12,22 @@
             <ColumnDefinition Width="*" />
         </Grid.ColumnDefinitions>
 
-        <DataGrid x:Name="KonyvDataGrid"
-Grid.Column="1"
-AutoGenerateColumns="True"
-IsReadOnly="True"
-SelectionChanged="kivalasztas" />
+        <DataGrid x:Name="KonyvDataGrid" Grid.Column="1" AutoGenerateColumns="False" IsReadOnly="True" SelectionChanged="kivalasztas" >
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Cím" Binding="{Binding cim}" />
+                <DataGridTextColumn Header="Szerzők" Binding="{Binding Szerzok}" />
+                <DataGridTextColumn Header="Kiadó" Binding="{Binding kiado.nev}" />
+                <DataGridTextColumn Header="Kiadás éve" Binding="{Binding kiado.kiadas_ev}" />
+                <DataGridTextColumn Header="Ország" Binding="{Binding kiado.orszag}" />
+                <DataGridTextColumn Header="Oldalszám" Binding="{Binding oldalszam}" />
+                <DataGridTextColumn Header="Kategóriák" Binding="{Binding Kategoriak}" />
+                <DataGridTextColumn Header="Ár" Binding="{Binding ar}" />
+                <DataGridCheckBoxColumn Header="Elkészült" Binding="{Binding elkeszult}" />
+            </DataGrid.Columns>
+        </DataGrid>
 
-        
-            <StackPanel Margin="10">
+
+        <StackPanel Margin="10">
                 <Label Content="Könyvek" />
 
                 <Label Content="Könyv címe" />
