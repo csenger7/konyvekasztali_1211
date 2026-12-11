@@ -79,10 +79,22 @@ namespace konyvekasztalk
             Kiir();
         }
 
-        
+        private void torolButton_Click(object sender, RoutedEventArgs e)
+        {
+            if (KonyvDataGrid.SelectedItem is Konyv selectedKonyv)
+            {
+                konyvek.Remove(selectedKonyv);
+                KonyvDataGrid.Items.Refresh();
+                Kiir();
+            }
+            else
+            {
+                MessageBox.Show("Kérlek, válassz ki egy könyvet a törléshez!");
+            }
+        }
 
-        
 
-       
+
+
     }
 }
