@@ -1,0 +1,67 @@
+﻿<Window x:Class="konyvekasztalk.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:konyvekasztalk"
+        mc:Ignorable="d"
+        Title="Könyvtár" Height="750" Width="1200">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="250" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <DataGrid x:Name="KonyvDataGrid"
+Grid.Column="1"
+AutoGenerateColumns="True"
+IsReadOnly="True"
+SelectionChanged="kivalasztas" />
+
+        
+            <StackPanel Margin="10">
+                <Label Content="Könyvek" />
+
+                <Label Content="Könyv címe" />
+                <TextBox x:Name="cimTextBox" Margin="0,0,0,10" />
+
+                <Label Content="Szerzők (vesszővel elválasztva)" />
+                <TextBox x:Name="szerzokTextBox" Margin="0,0,0,10" />
+
+                <Label Content="Kiadó neve" />
+                <TextBox x:Name="kiadoTextBox" Margin="0,0,0,10" />
+
+                <Label Content="Kiadás éve" />
+                <TextBox x:Name="kiadasEvTextBox" Margin="0,0,0,10" />
+
+                <Label Content="Ország" />
+                <TextBox x:Name="orszagTextBox" Margin="0,0,0,10" />
+
+                <Label Content="Oldalszám" />
+                <TextBox x:Name="oldalszamTextBox" Margin="0,0,0,10" />
+
+                <Label Content="Kategóriák (vesszővel elválasztva)" />
+                <TextBox x:Name="kategoriakTextBox" Margin="0,0,0,10" />
+
+                <Label Content="Könyv ára" />
+                <TextBox x:Name="arTextBox" Margin="0,0,0,10" />
+
+                <CheckBox x:Name="elkeszultCheckBox"
+Content="Elkészült"
+Margin="0,0,0,10" />
+
+                <Button Content="Könyv hozzáadása"
+Click="hozzaadButton_Click"
+Margin="0,0,0,10" />
+
+                <Button Content="Könyv törlése"
+Click="torolButton_Click"
+Margin="0,0,0,10" />
+
+                <Button Content="Könyv módosítása"
+Click="modositButton_Click"
+Margin="0,0,0,10" />
+            </StackPanel>
+        
+    </Grid>
+</Window>
